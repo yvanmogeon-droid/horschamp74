@@ -1,5 +1,17 @@
 [
   {
+    "titre": "LES PFAS CERCLENT LYON PAR LE SUD : ET NOUS, ON BOIT QUOI ?",
+    "slug": "2026-11-30-a",
+    "date": "2026-11-30T17:27:35.000+02:00",
+    "datePrefix": "2026-11-30",
+    "category": "pollution",
+    "source": "ARS Auvergne-Rhône-Alpes",
+    "image": "https://images.unsplash.com/photo-1659032877740-3a6e6b335832?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNTk2NTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Au sud de Lyon, les polluants éternels ont trouvé leur terrain de jeu. Les PFAS — ces molécules fluorées quasi indestructibles, utilisées dans les revêtements antiadhésifs, les mousses anti-incendie, les emballages alimentaires — contaminent les eaux et les sols d'une zone que l'ARS Auvergne-Rhône-A",
+    "lieu": "Auvergne-Rhône-Alpes",
+    "url": "/breves/2026-11-30-a/"
+  },
+  {
     "titre": "À CHAMONIX, 30 ANS DE COUPS DE PIED AUX FESSES DE LA MONTAGNE",
     "slug": "2026-11-29-a",
     "date": "2026-11-29T14:33:39.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "L'Abondance, ce n'est pas qu'un fromage à raclette du dimanche soir. C'est une race, un territoire, un AOP construit sur des siècles de transhumance et d'herbe grasse. Problème : l'herbe grasse dépend de la neige qui fond en mai, des pluies de juillet, d'étés qui ne carbonisent pas les alpages. Tout",
     "lieu": "Haute-Savoie",
     "url": "/breves/2026-10-01-a/"
-  },
-  {
-    "titre": "LE LAC D'ANNECY PERD 1 CM D'EAU PAR JOUR : LE COMPTE À REBOURS",
-    "slug": "2026-09-30-a",
-    "date": "2026-09-30T11:21:58.000+02:00",
-    "datePrefix": "2026-09-30",
-    "category": "eau",
-    "source": "ECO Savoie Mont Blanc",
-    "image": "https://images.unsplash.com/photo-1719262065551-12cba73fb6a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTA3NjczMTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Un centimètre par jour. Ce n'est pas une estimation catastrophiste — c'est la mesure relevée sur le lac d'Annecy en ce début d'automne. À ce rythme, sans pluie significative ni recharge des nappes, le calcul se fait vite et il n'est pas rassurant. On a déjà parlé des bateaux cloués au port, des rest",
-    "lieu": "Annecy",
-    "url": "/breves/2026-09-30-a/"
   }
 ]
