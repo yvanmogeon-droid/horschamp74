@@ -1,5 +1,17 @@
 [
   {
+    "titre": "LA POLLUTION AU POLYPROPYLÈNE ARRIVE EN PARLEMENT : ET NOS RIVIÈRES, ELLES ATTENDENT QUOI ?",
+    "slug": "2026-12-02-a",
+    "date": "2026-12-02T00:23:07.000+02:00",
+    "datePrefix": "2026-12-02",
+    "category": "pollution",
+    "source": "Le Dauphiné",
+    "image": "https://images.unsplash.com/photo-1792853598424-bbb83e12d97c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNzA5ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Du plastique fragmenté, invisible à l'œil nu, qui colonise les cours d'eau et les sols. Le polypropylène — ce polymère qu'on retrouve partout, des emballages alimentaires aux tuyaux de chantier — est au cœur d'une interpellation parlementaire que vient de lancer Jean-François Coulomme, député de la ",
+    "lieu": "Auvergne-Rhône-Alpes",
+    "url": "/breves/2026-12-02-a/"
+  },
+  {
     "titre": "LES PFAS CERCLENT LYON PAR LE SUD : ET NOUS, ON BOIT QUOI ?",
     "slug": "2026-11-30-a",
     "date": "2026-11-30T17:27:35.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Attendez — article 6 déjà traité sous l'angle \"niveau du lac\". Reprenons. --- LE CERN VEUT UN NOUVEL ACCÉLÉRATEUR : FNE LUI COLLE UNE FACTURE ENVIRONNEMENTALE À cheval entre la Haute-Savoie et le canton de Genève, le CERN est une fierté locale depuis des décennies — l'endroit où l'on perce les secre",
     "lieu": "Auvergne-Rhône-Alpes",
     "url": "/breves/2026-10-02-a/"
-  },
-  {
-    "titre": "DANS LES ALPAGES DE HAUTE-SAVOIE, L'ABONDANCE APPREND À SURVIVRE SANS NEIGE",
-    "slug": "2026-10-01-a",
-    "date": "2026-10-01T11:48:45.000+02:00",
-    "datePrefix": "2026-10-01",
-    "category": "energie",
-    "source": "Ecomnews",
-    "image": "https://images.unsplash.com/photo-1758465915357-85b368938921?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTA4NTUzMjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "L'Abondance, ce n'est pas qu'un fromage à raclette du dimanche soir. C'est une race, un territoire, un AOP construit sur des siècles de transhumance et d'herbe grasse. Problème : l'herbe grasse dépend de la neige qui fond en mai, des pluies de juillet, d'étés qui ne carbonisent pas les alpages. Tout",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-10-01-a/"
   }
 ]
