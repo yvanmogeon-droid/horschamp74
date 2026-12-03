@@ -1,5 +1,17 @@
 [
   {
+    "titre": "DES PFAS DANS LES ŒUFS DE TROIS VILLAGES : LES POULES DU 74 TRAHISSENT LEURS MAÎTRES",
+    "slug": "2026-12-03-a",
+    "date": "2026-12-03T05:36:26.000+02:00",
+    "datePrefix": "2026-12-03",
+    "category": "pollution",
+    "source": "Le Messager",
+    "image": "https://images.unsplash.com/photo-1788541280742-625a22e16181?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNzYxODZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Elles picorent dans le jardin, grattent la terre, avalent ce qu'elles trouvent. Et c'est précisément là que le problème commence. Trois nouvelles communes de Haute-Savoie viennent d'être ajoutées à la liste des zones où les œufs des poules élevées en plein air sont désormais soumis à restrictions po",
+    "lieu": "Haute-Savoie",
+    "url": "/breves/2026-12-03-a/"
+  },
+  {
     "titre": "LA POLLUTION AU POLYPROPYLÈNE ARRIVE EN PARLEMENT : ET NOS RIVIÈRES, ELLES ATTENDENT QUOI ?",
     "slug": "2026-12-02-a",
     "date": "2026-12-02T00:23:07.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Un chantier qui avance, des alertes qui s'accumulent, et des autorités qui font la sourde oreille. FNE Auvergne-Rhône-Alpes tire la sonnette d'alarme sur l'A412 — cette autoroute en construction qui doit relier le Chablais à la Suisse — et dénonce ce qu'elle appelle un « silence coupable » des pouvo",
     "lieu": "Chablais",
     "url": "/breves/2026-10-03-a/"
-  },
-  {
-    "titre": "LE LAC D'ANNECY FAIT PEUR AUX RIVERAINS, MAIS LE CERN INQUIÈTE FNE",
-    "slug": "2026-10-02-a",
-    "date": "2026-10-02T11:21:54.000+02:00",
-    "datePrefix": "2026-10-02",
-    "category": "energie",
-    "source": "FNE Auvergne Rhône Alpes",
-    "image": "https://images.unsplash.com/photo-1484257239951-bc041297440e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTA5NDAxMTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Attendez — article 6 déjà traité sous l'angle \"niveau du lac\". Reprenons. --- LE CERN VEUT UN NOUVEL ACCÉLÉRATEUR : FNE LUI COLLE UNE FACTURE ENVIRONNEMENTALE À cheval entre la Haute-Savoie et le canton de Genève, le CERN est une fierté locale depuis des décennies — l'endroit où l'on perce les secre",
-    "lieu": "Auvergne-Rhône-Alpes",
-    "url": "/breves/2026-10-02-a/"
   }
 ]
