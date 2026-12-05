@@ -1,5 +1,17 @@
 [
   {
+    "titre": "UN CORPS RESSURGIT DES ALPES APRÈS 70 ANS : LES GLACIERS RENDENT DES COMPTES",
+    "slug": "2026-12-05-a",
+    "date": "2026-12-05T14:42:47.000+02:00",
+    "datePrefix": "2026-12-05",
+    "category": "montagne",
+    "source": "Slate.fr",
+    "image": "https://images.unsplash.com/photo-1630758710988-bded9d5548b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0ODE3Njd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Soixante-dix ans sous la glace. Et puis, sans crier gare, la montagne restitue. Dans les Alpes suisses, un corps humain a resurgi de la glace — intact ou presque, comme préservé par le froid depuis une époque où la guerre était encore fraîche dans les mémoires. L'identité de cet homme reste un mystè",
+    "lieu": "Alpes suisses",
+    "url": "/breves/2026-12-05-a/"
+  },
+  {
     "titre": "EN HAUTE-SAVOIE, L'EAU ABONDANTE DEVIENT UNE LÉGENDE À RACONTER AUX ENFANTS",
     "slug": "2026-12-04-a",
     "date": "2026-12-04T06:21:21.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Juillet, quelque part en Haute-Savoie. Les waders aux genoux, des agents de la fédération de pêche descendent dans des bras de rivières réduits à des flaques. Pas pour pêcher — pour sauver. L'électropêche de sauvetage, c'est ça : on envoie un courant dans l'eau, les poissons remontent à la surface, ",
     "lieu": "Haute-Savoie",
     "url": "/breves/2026-10-05-a/"
-  },
-  {
-    "titre": "UN SAC-POUBELLE ABANDONNÉ À 100 EUROS : LA VILLE QUI SORT LES GRIFFES",
-    "slug": "2026-10-04-a",
-    "date": "2026-10-04T11:17:31.000+02:00",
-    "datePrefix": "2026-10-04",
-    "category": "dechets",
-    "source": "Le Messager",
-    "image": "https://images.unsplash.com/photo-1629374249658-a280c296f504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTExMTI2NTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Poser un sac-poubelle au mauvais endroit, au mauvais moment, et voilà une amende de 100 euros qui tombe. Dans une ville de Haute-Savoie — dont Le Messager révèle la politique musclée — les dépôts sauvages ne sont plus tolérés, même pour un seul sac égaré sur le trottoir. Fini le temps où l'on regard",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-10-04-a/"
   }
 ]
