@@ -1,5 +1,17 @@
 [
   {
+    "titre": "LA VALLÉE DE L'ARVE RESPIRE DE L'ORANGE : LES PARTICULES FINES REVIENNENT",
+    "slug": "2026-12-07-a",
+    "date": "2026-12-07T17:33:45.000+02:00",
+    "datePrefix": "2026-12-07",
+    "category": "pollution",
+    "source": "Le Dauphiné Libéré",
+    "image": "https://images.unsplash.com/photo-1606166157608-66f54753091a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2NjQ4MjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Fin de semaine compliquée pour les poumons de la vallée de l'Arve. Le capteur d'Atmo Auvergne-Rhône-Alpes a basculé en vigilance orange aux particules fines — ces micropoussières PM10 et PM2,5 qui s'infiltrent dans les bronches, irritent les voies respiratoires et ne se voient pas à l'œil nu, sauf q",
+    "lieu": "Vallée de l'Arve",
+    "url": "/breves/2026-12-07-a/"
+  },
+  {
     "titre": "UNE NOUVELLE LIGNE DE BUS COLLE AU LÉMAN EXPRESS DEPUIS LE PAYS DE GEX",
     "slug": "2026-12-06-a",
     "date": "2026-12-06T14:42:20.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Pendant qu'Annecy surveille son lac centimètre par centimètre, c'est plus au sud que le choc est le plus brutal. Des chercheurs viennent de révéler de nouvelles données sur la disparition du glacier de la Durance, dans les Hautes-Alpes : ce vestige glaciaire, déjà réduit à l'état de symbole, s'effac",
     "lieu": "Hautes-Alpes",
     "url": "/breves/2026-10-07-a/"
-  },
-  {
-    "titre": "TROIS MILITANTS PERCHÉS DANS LES ARBRES DE L'A412 : LE CHANTIER NE S'ARRÊTE PAS",
-    "slug": "2026-10-06-a",
-    "date": "2026-10-06T12:13:56.000+02:00",
-    "datePrefix": "2026-10-06",
-    "category": "montagne",
-    "source": "France 3",
-    "image": "https://images.unsplash.com/photo-1730059263123-2f2b247c9df9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTEyODg4MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Pendant que les pelleteuses avancent, eux ne bougent pas. Trois militants écologistes se sont installés dans des arbres situés directement sur le tracé du chantier de l'A412, en Haute-Savoie — cette autoroute qui doit relier le Chablais à la Suisse et qui divise la région depuis des années. Leur mes",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-10-06-a/"
   }
 ]
