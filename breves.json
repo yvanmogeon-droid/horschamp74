@@ -1,5 +1,17 @@
 [
   {
+    "titre": "LA PISCICULTURE DE LA PUYA RENAÎT : DES TRUITES BIENTÔT DANS LES TORRENTS DU 74",
+    "slug": "2026-12-08-a",
+    "date": "2026-12-08T17:11:30.000+02:00",
+    "datePrefix": "2026-12-08",
+    "category": "animaux",
+    "source": "Département de la Haute-Savoie",
+    "image": "https://images.unsplash.com/photo-1611330100658-c3d69aa114a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NDk4OTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Elle était à l'abandon, ou presque. La pisciculture de la Puya, en Haute-Savoie, vient d'entamer sa réhabilitation — et l'inauguration des travaux marque le début d'un chantier qui concerne bien plus que quelques bassins à poissons. Dans un département où les rivières ont souffert cet été — étiages ",
+    "lieu": "Haute-Savoie",
+    "url": "/breves/2026-12-08-a/"
+  },
+  {
     "titre": "LA VALLÉE DE L'ARVE RESPIRE DE L'ORANGE : LES PARTICULES FINES REVIENNENT",
     "slug": "2026-12-07-a",
     "date": "2026-12-07T17:33:45.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Chaque matin, c'est la même scène : on pousse, on se tasse, on retient sa respiration entre Annemasse et Genève. Le Léman Express, inauguré en grande pompe en 2019 comme la révolution ferroviaire transfrontalière, croule sous son propre succès. Les rames affichent complet dès les premières heures, e",
     "lieu": "Annemasse",
     "url": "/breves/2026-10-08-a/"
-  },
-  {
-    "titre": "LE LAC D'ANNECY PERD DE L'EAU, MAIS C'EST LE GLACIER DE LA DURANCE QUI DISPARAÎT",
-    "slug": "2026-10-07-a",
-    "date": "2026-10-07T12:00:37.000+02:00",
-    "datePrefix": "2026-10-07",
-    "category": "energie",
-    "source": "Le Dauphiné",
-    "image": "https://images.unsplash.com/photo-1779185256332-6558e652b482?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTEzNzQ0Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Pendant qu'Annecy surveille son lac centimètre par centimètre, c'est plus au sud que le choc est le plus brutal. Des chercheurs viennent de révéler de nouvelles données sur la disparition du glacier de la Durance, dans les Hautes-Alpes : ce vestige glaciaire, déjà réduit à l'état de symbole, s'effac",
-    "lieu": "Hautes-Alpes",
-    "url": "/breves/2026-10-07-a/"
   }
 ]
