@@ -1,5 +1,17 @@
 [
   {
+    "titre": "L'ÉTÉ 2026 A FRACASSÉ LES THERMOMÈTRES DES ALPES : VOICI LES CHIFFRES",
+    "slug": "2026-12-09-a",
+    "date": "2026-12-09T19:27:31.000+02:00",
+    "datePrefix": "2026-12-09",
+    "category": "eau",
+    "source": "meteo suisse",
+    "image": "https://images.unsplash.com/photo-1781388505417-5870551d87fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NDQ0NTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Sécheresse extrême. L'adjectif, dans la bouche de Météo Suisse, ne relève pas du sensationnalisme — c'est le qualificatif technique retenu pour décrire ce que les Alpes ont traversé entre avril et septembre 2026. Et les chiffres qui accompagnent ce bilan semestriel donnent le vertige. De nombreux re",
+    "lieu": "Auvergne-Rhône-Alpes",
+    "url": "/breves/2026-12-09-a/"
+  },
+  {
     "titre": "LA PISCICULTURE DE LA PUYA RENAÎT : DES TRUITES BIENTÔT DANS LES TORRENTS DU 74",
     "slug": "2026-12-08-a",
     "date": "2026-12-08T17:11:30.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Soixante-dix centimètres. C'est la hauteur que le lac d'Annecy a perdue depuis le début de l'été — et ce chiffre, mesuré cet automne, commence à peser très concrètement sur la vie des gens qui habitent ses rives. Pas les plagistes, pas les touristes : les riverains, ceux qui ont un ponton, un jardin",
     "lieu": "Annecy",
     "url": "/breves/2026-10-09-a/"
-  },
-  {
-    "titre": "LE LÉMAN EXPRESS BONDIT À 60 000 VOYAGEURS : LES FRONTALIERS N'EN PEUVENT PLUS",
-    "slug": "2026-10-08-a",
-    "date": "2026-10-08T12:14:49.000+02:00",
-    "datePrefix": "2026-10-08",
-    "category": "mobilite",
-    "source": "Le Messager",
-    "image": "https://images.unsplash.com/photo-1777603597167-b72ddef034ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTE0NjE2ODl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Chaque matin, c'est la même scène : on pousse, on se tasse, on retient sa respiration entre Annemasse et Genève. Le Léman Express, inauguré en grande pompe en 2019 comme la révolution ferroviaire transfrontalière, croule sous son propre succès. Les rames affichent complet dès les premières heures, e",
-    "lieu": "Annemasse",
-    "url": "/breves/2026-10-08-a/"
   }
 ]
