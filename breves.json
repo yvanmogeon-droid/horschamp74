@@ -1,5 +1,17 @@
 [
   {
+    "titre": "L'EAU DU LAC D'ANNECY CHAUFFE 750 LOGEMENTS ET PERSONNE NE LE SAIT",
+    "slug": "2026-12-10-a",
+    "date": "2026-12-10T21:21:42.000+02:00",
+    "datePrefix": "2026-12-10",
+    "category": "energie",
+    "source": "Le Dauphiné",
+    "image": "https://images.unsplash.com/photo-1788145653722-ac628505a67a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5Mzc3MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Sous la surface de l'un des lacs les plus photographiés de France, une tuyauterie discrète fait un travail que peu de gens soupçonnent : elle puise des calories dans l'eau froide des profondeurs du lac d'Annecy pour chauffer des appartements. Pas des panneaux solaires, pas une chaudière à gaz — l'ea",
+    "lieu": "Annecy",
+    "url": "/breves/2026-12-10-a/"
+  },
+  {
     "titre": "L'ÉTÉ 2026 A FRACASSÉ LES THERMOMÈTRES DES ALPES : VOICI LES CHIFFRES",
     "slug": "2026-12-09-a",
     "date": "2026-12-09T19:27:31.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "À Chamonix, on ne coupe plus tout. Délibérément. La commune a décidé de laisser des îlots de forêt à l'abandon — pas par manque de budget, mais par choix. Ces parcelles, volontairement soustraites à la gestion forestière, sont censées redevenir ce qu'elles étaient avant qu'on les optimise : un fouil",
     "lieu": "Chamonix",
     "url": "/breves/2026-10-10-a/"
-  },
-  {
-    "titre": "70 CM SOUS L'EAU : LE LAC D'ANNECY MANGE LES PONTONS DES RIVERAINS",
-    "slug": "2026-10-09-a",
-    "date": "2026-10-09T12:06:11.000+02:00",
-    "datePrefix": "2026-10-09",
-    "category": "eau",
-    "source": "Nos Alpes",
-    "image": "https://images.unsplash.com/photo-1598374461265-4be639b18660?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTE1NDc1NzF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Soixante-dix centimètres. C'est la hauteur que le lac d'Annecy a perdue depuis le début de l'été — et ce chiffre, mesuré cet automne, commence à peser très concrètement sur la vie des gens qui habitent ses rives. Pas les plagistes, pas les touristes : les riverains, ceux qui ont un ponton, un jardin",
-    "lieu": "Annecy",
-    "url": "/breves/2026-10-09-a/"
   }
 ]
