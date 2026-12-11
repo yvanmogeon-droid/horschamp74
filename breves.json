@@ -1,5 +1,17 @@
 [
   {
+    "titre": "À MARLIOZ, DES ANIMAUX BRÛLÉS VIFS CHERCHENT DES DONATEURS POUR SURVIVRE",
+    "slug": "2026-12-11-a",
+    "date": "2026-12-11T22:25:38.000+02:00",
+    "datePrefix": "2026-12-11",
+    "category": "animaux",
+    "source": "Le Dauphiné",
+    "image": "https://images.unsplash.com/photo-1709788938316-7e7f41a0bed9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMjc5Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Un chat avec des traces de brûlures intentionnelles. Un animal amputé. Et une SPA qui lance un appel aux dons parce qu'elle n'a plus les moyens d'assumer seule les soins d'urgence. À Marlioz, en Haute-Savoie, le refuge de la Société Protectrice des Animaux se retrouve face à des cas de maltraitance ",
+    "lieu": "Marlioz",
+    "url": "/breves/2026-12-11-a/"
+  },
+  {
     "titre": "L'EAU DU LAC D'ANNECY CHAUFFE 750 LOGEMENTS ET PERSONNE NE LE SAIT",
     "slug": "2026-12-10-a",
     "date": "2026-12-10T21:21:42.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Attends. Sujet déjà traité plusieurs fois. Cherchons autre chose. Les PFAS à Renage (art. 9) — pollution éternelle dans les œufs, en Isère, pas encore traité. Angle solide, concret, territoire AURA. Go. DES PFAS DANS LES ŒUFS DE RENAGE : CE QUE MANGEAIENT VOS POULES À Renage, commune iséroise de 4 0",
     "lieu": "Renage",
     "url": "/breves/2026-10-11-a/"
-  },
-  {
-    "titre": "CHAMONIX LAISSE SES FORÊTS REDEVENIR SAUVAGES, CARRÉ PAR CARRÉ",
-    "slug": "2026-10-10-a",
-    "date": "2026-10-10T11:22:49.000+02:00",
-    "datePrefix": "2026-10-10",
-    "category": "montagne",
-    "source": "Le Dauphiné",
-    "image": "https://images.unsplash.com/photo-1693597548153-41d5cfc9e4e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTE2MzEzNjl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "À Chamonix, on ne coupe plus tout. Délibérément. La commune a décidé de laisser des îlots de forêt à l'abandon — pas par manque de budget, mais par choix. Ces parcelles, volontairement soustraites à la gestion forestière, sont censées redevenir ce qu'elles étaient avant qu'on les optimise : un fouil",
-    "lieu": "Chamonix",
-    "url": "/breves/2026-10-10-a/"
   }
 ]
