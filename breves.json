@@ -1,5 +1,17 @@
 [
   {
+    "titre": "5 000 LITRES DE FIOUL DANS UNE RIVIÈRE DE L'AIN : LA NAPPE TREMBLE AUSSI",
+    "slug": "2026-12-12-a",
+    "date": "2026-12-12T21:03:21.000+02:00",
+    "datePrefix": "2026-12-12",
+    "category": "pollution",
+    "source": "France 3",
+    "image": "https://images.unsplash.com/photo-1679297684862-66a6bc0d0646?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxMDk0MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Cinq mille litres. C'est le volume d'hydrocarbures qui s'est déversé dans une rivière d'une petite commune de l'Ain — suffisant pour asphyxier une faune aquatique sur des centaines de mètres, teinter l'eau d'un film irisé caractéristique et déclencher l'alerte aux captages d'eau potable en aval. Le ",
+    "lieu": "Ain",
+    "url": "/breves/2026-12-12-a/"
+  },
+  {
     "titre": "À MARLIOZ, DES ANIMAUX BRÛLÉS VIFS CHERCHENT DES DONATEURS POUR SURVIVRE",
     "slug": "2026-12-11-a",
     "date": "2026-12-11T22:25:38.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "57 000 mètres carrés. C'est la surface du lac Léman qui a viré au rouge écarlate après qu'une quantité non précisée d'encre industrielle s'est déversée accidentellement dans une rivière affluente, en Haute-Savoie. Pas un coucher de soleil sur l'eau — une nappe cramoisie qui s'étale, visible à l'œil ",
     "lieu": "Lac Léman",
     "url": "/breves/2026-10-12-a/"
-  },
-  {
-    "titre": "LE LAC D'ANNECY À COURT D'EAU : LES BATEAUX COINCÉS, L'ÉCO COULE",
-    "slug": "2026-10-11-a",
-    "date": "2026-10-11T11:36:34.000+02:00",
-    "datePrefix": "2026-10-11",
-    "category": "pollution",
-    "source": "ici.fr",
-    "image": "https://images.unsplash.com/photo-1765988298957-6c44157fbe04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTE3MTg1OTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Attends. Sujet déjà traité plusieurs fois. Cherchons autre chose. Les PFAS à Renage (art. 9) — pollution éternelle dans les œufs, en Isère, pas encore traité. Angle solide, concret, territoire AURA. Go. DES PFAS DANS LES ŒUFS DE RENAGE : CE QUE MANGEAIENT VOS POULES À Renage, commune iséroise de 4 0",
-    "lieu": "Renage",
-    "url": "/breves/2026-10-11-a/"
   }
 ]
