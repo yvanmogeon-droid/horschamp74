@@ -1,5 +1,17 @@
 [
   {
+    "titre": "UNE USINE À IA ENGLOUTIT L'ÉQUIVALENT D'UN RÉACTEUR EN AUVERGNE",
+    "slug": "2026-12-13-a",
+    "date": "2026-12-13T20:22:23.000+02:00",
+    "datePrefix": "2026-12-13",
+    "category": "tech-ia",
+    "source": "France 3",
+    "image": "https://images.unsplash.com/photo-1484253292651-6e940b0a0e26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxOTMzNDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Un réacteur nucléaire. C'est la comparaison que lâche France 3 pour décrire la consommation électrique du projet d'« usine à IA » qui s'apprête à s'installer en Auvergne. Pas un data center classique avec ses rangées de serveurs sagement refroidis — quelque chose de bien plus massif, un projet hors ",
+    "lieu": "Auvergne-Rhône-Alpes",
+    "url": "/breves/2026-12-13-a/"
+  },
+  {
     "titre": "5 000 LITRES DE FIOUL DANS UNE RIVIÈRE DE L'AIN : LA NAPPE TREMBLE AUSSI",
     "slug": "2026-12-12-a",
     "date": "2026-12-12T21:03:21.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Des décennies de phosphore, d'algues et d'eau verdâtre. Et puis, presque sans crier gare, le lac du Bourget s'est mis à briller d'un bleu-vert éclatant. Pas grâce à une station d'épuration dernier cri, pas grâce à une campagne de sensibilisation citoyenne — c'est la conclusion qui surprend dans cet ",
     "lieu": "Lac du Bourget",
     "url": "/breves/2026-10-13-a/"
-  },
-  {
-    "titre": "LE LÉMAN VIRE AU ROUGE : 57 000 M² D'ENCRE DANS LE LAC",
-    "slug": "2026-10-12-a",
-    "date": "2026-10-12T13:33:10.000+02:00",
-    "datePrefix": "2026-10-12",
-    "category": "eau",
-    "source": "Le Dauphiné",
-    "image": "https://images.unsplash.com/photo-1768582688156-829caadc2c16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTE4MTE5OTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "57 000 mètres carrés. C'est la surface du lac Léman qui a viré au rouge écarlate après qu'une quantité non précisée d'encre industrielle s'est déversée accidentellement dans une rivière affluente, en Haute-Savoie. Pas un coucher de soleil sur l'eau — une nappe cramoisie qui s'étale, visible à l'œil ",
-    "lieu": "Lac Léman",
-    "url": "/breves/2026-10-12-a/"
   }
 ]
