@@ -1,5 +1,17 @@
 [
   {
+    "titre": "L'AUVERGNE-RHÔNE-ALPES PRODUIT PLUS D'ÉLECTRICITÉ VERTE QUE TOUTE LA FRANCE NE L'IMAGINE",
+    "slug": "2026-12-16-b",
+    "date": "2026-12-16T16:19:18.000+02:00",
+    "datePrefix": "2026-12-16",
+    "category": "energie",
+    "source": "AEF info",
+    "image": "https://images.unsplash.com/photo-1761063091833-9eb3f1d76d5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0Mzc5NTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Le chiffre est tombé discrètement, signé par le Syndicat des Énergies Renouvelables : la région Auvergne-Rhône-Alpes abrite désormais le plus grand parc d'électricité renouvelable de France métropolitaine. Pas le plus médiatisé, pas le plus récent — le plus grand, tout simplement. Derrière ce titre,",
+    "lieu": "Auvergne-Rhône-Alpes",
+    "url": "/breves/2026-12-16-b/"
+  },
+  {
     "titre": "EN HIVER AU LAC DU BOURGET, ON PLONGE ET LES AUTORITÉS REGARDENT AILLEURS",
     "slug": "2026-12-16-a",
     "date": "2026-12-16T01:34:21.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Autour du lac du Bourget, les panneaux de restriction sont apparus discrètement, presque comme chaque année. Sauf que cette fois, les agriculteurs et les riverains le disent sans détour : \"on fait très attention\". Traduction : l'eau manque, et pas qu'un peu. La sécheresse qui s'étire depuis l'été a ",
     "lieu": "Lac du Bourget",
     "url": "/breves/2026-10-16-a/"
-  },
-  {
-    "titre": "L'ALPAGE DE SULENS FORME LES BERGERS QUE LA MONTAGNE RÉCLAME",
-    "slug": "2026-10-15-a",
-    "date": "2026-10-15T10:18:26.000+02:00",
-    "datePrefix": "2026-10-15",
-    "category": "montagne",
-    "source": "agriculture.gouv.fr",
-    "image": "https://images.unsplash.com/photo-1730161912775-7af809402558?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTIwNTk1MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "C'est un bout d'alpe perché dans les Aravis, entre Thônes et la Clusaz, qui fait figure d'exception nationale. L'alpage-école de Sulens est probablement le seul endroit en France où l'on apprend vraiment le métier de fromager-alpagiste les bottes dans la boue et le foin, pas dans un amphi. Chaque ét",
-    "lieu": "Aravis",
-    "url": "/breves/2026-10-15-a/"
   }
 ]
