@@ -1,5 +1,17 @@
 [
   {
+    "titre": "LE BOURGET-DU-LAC NOIE SES VOISINS DE LAC DANS LES DÉTAILS SANITAIRES",
+    "slug": "2026-12-18-a",
+    "date": "2026-12-18T11:37:49.000+02:00",
+    "datePrefix": "2026-12-18",
+    "category": "eau",
+    "source": "Le Dauphiné",
+    "image": "https://images.unsplash.com/photo-1562832060-9c2390fa79e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1OTM4Njl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Sept mois de déversement, c'était annoncé. Ce qu'on savait moins, c'est l'ampleur des dégâts documentés depuis. La commune du Bourget-du-Lac vient de détailler publiquement les conséquences concrètes de la déviation des eaux usées traitées vers le lac — le plus grand lac naturel de France, donc, cel",
+    "lieu": "Le Bourget-du-Lac",
+    "url": "/breves/2026-12-18-a/"
+  },
+  {
     "titre": "LA POLICE DE LA NATURE COLLE AU CANON DES CHASSEURS, ET ÇA DÉRANGE",
     "slug": "2026-12-17-a",
     "date": "2026-12-17T11:55:34.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Trente mètres. Pas en dix ans, pas depuis le début du siècle — en un seul été. Le front du glacier de Saint-Sorlin, dans le massif des Grandes Rousses (Isère), a reculé de 30 mètres entre juin et octobre 2026. Les glaciologues qui mesurent ce vestige depuis des décennies le disent sans détour : le r",
     "lieu": "Auvergne-Rhône-Alpes",
     "url": "/breves/2026-10-18-a/"
-  },
-  {
-    "titre": "LE FROMAGE D'ABONDANCE MONTE SES ALPAGES… ET CRAINT DE NE PLUS POUVOIR",
-    "slug": "2026-10-17-a",
-    "date": "2026-10-17T09:40:59.000+02:00",
-    "datePrefix": "2026-10-17",
-    "category": "montagne",
-    "source": "Ecomnews",
-    "image": "https://images.unsplash.com/photo-1579973258979-58317a9c59d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTIyMzAwNTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "L'Abondance. Un nom de vallée, une race de vache, un fromage AOP qui sent la montagne. Et une filière qui scrute le thermomètre avec une anxiété croissante. Car ce qui fait la réputation du fromage d'Abondance — l'herbe grasse des alpages de haute altitude, la flore sauvage, le lait d'été —, c'est e",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-10-17-a/"
   }
 ]
