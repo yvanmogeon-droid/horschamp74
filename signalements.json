@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-19-a",
+    "titre": "PIC & PROPRE RAMASSE LES DÉCHETS SAVOYARDS ET CRÉE DES EMPLOIS AU PASSAGE",
+    "lieu": "Savoie",
+    "date": "2026-12-19T11:00:18.000+02:00",
+    "url": "/breves/2026-12-19-a/"
+  },
+  {
     "slug": "2026-12-18-a",
     "titre": "LE BOURGET-DU-LAC NOIE SES VOISINS DE LAC DANS LES DÉTAILS SANITAIRES",
     "lieu": "Le Bourget-du-Lac",
@@ -1357,10 +1364,5 @@
     "slug": "2026-05-30-a",
     "lieu": "Annecy",
     "url": "/breves/2026-05-30-a/"
-  },
-  {
-    "slug": "2026-05-29-a",
-    "lieu": "Annecy",
-    "url": "/breves/2026-05-29-a/"
   }
 ]
