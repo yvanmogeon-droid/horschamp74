@@ -1,5 +1,17 @@
 [
   {
+    "titre": "2,4 MÈTRES DE NEIGE EN ISÈRE : LA MONTAGNE QUI DÉMARRE EN TROMBE",
+    "slug": "2026-12-20-a",
+    "date": "2026-12-20T11:10:55.000+02:00",
+    "datePrefix": "2026-12-20",
+    "category": "montagne",
+    "source": "Actu.fr",
+    "image": "https://images.unsplash.com/photo-1738673861158-ff15af0a205d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3NjUwNTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Fin novembre, les dameuses de Chamrousse n'ont pas eu à attendre. La station iséroise a rouvert ses pistes avec 2,4 mètres de neige au compteur — un niveau qualifié de \"record\" par ses responsables, à une période où les exploitants de stations regardent habituellement le ciel avec inquiétude. Le con",
+    "lieu": "Chamrousse",
+    "url": "/breves/2026-12-20-a/"
+  },
+  {
     "titre": "PIC & PROPRE RAMASSE LES DÉCHETS SAVOYARDS ET CRÉE DES EMPLOIS AU PASSAGE",
     "slug": "2026-12-19-a",
     "date": "2026-12-19T11:00:18.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Quelques mètres cubes de déjections liquides, une paroi qui lâche, et c'est une rivière entière qui suffoque. La rupture d'une fosse à lisier dans la vallée des Usses, en Haute-Savoie, a provoqué ce que les acteurs locaux n'hésitent pas à appeler \"une catastrophe majeure\" : une coulée de matières or",
     "lieu": "Usses, Haute-Savoie",
     "url": "/breves/2026-10-20-a/"
-  },
-  {
-    "titre": "LE LAC D'ANNECY ASSÉCHÉ BLOQUE LES BATEAUX ET TUE L'ACTIVITÉ",
-    "slug": "2026-10-19-a",
-    "date": "2026-10-19T11:16:33.000+02:00",
-    "datePrefix": "2026-10-19",
-    "category": "animaux",
-    "source": "L'Essor Savoyard",
-    "image": "https://images.unsplash.com/photo-1710322928695-c7fb49886cb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTI0MDg1OTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Wait — ce sujet a déjà été traité plusieurs fois. Je cherche un angle vraiment nouveau dans le flux. DES CHATS PERDENT LES YEUX EN HAUTE-SAVOIE, ET LA SPA N'A PLUS DE PLACE Un chat qui perd un œil, puis l'autre. Pas à cause d'un accident — à cause d'une maladie qui ronge en silence, difficile à trai",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-10-19-a/"
   }
 ]
