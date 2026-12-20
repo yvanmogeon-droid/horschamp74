@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-20-a",
+    "titre": "2,4 MÈTRES DE NEIGE EN ISÈRE : LA MONTAGNE QUI DÉMARRE EN TROMBE",
+    "lieu": "Chamrousse",
+    "date": "2026-12-20T11:10:55.000+02:00",
+    "url": "/breves/2026-12-20-a/"
+  },
+  {
     "slug": "2026-12-19-a",
     "titre": "PIC & PROPRE RAMASSE LES DÉCHETS SAVOYARDS ET CRÉE DES EMPLOIS AU PASSAGE",
     "lieu": "Savoie",
@@ -1359,10 +1366,5 @@
     "slug": "2026-05-31-a",
     "lieu": "Annecy",
     "url": "/breves/2026-05-31-a/"
-  },
-  {
-    "slug": "2026-05-30-a",
-    "lieu": "Annecy",
-    "url": "/breves/2026-05-30-a/"
   }
 ]
