@@ -1,5 +1,17 @@
 [
   {
+    "titre": "HAIES CHAMPÊTRES EN HAUTE-SAVOIE : FNE VEUT REPLANTER CE QU'ON A RASÉ",
+    "slug": "2026-12-21-a",
+    "date": "2026-12-21T13:33:02.000+02:00",
+    "datePrefix": "2026-12-21",
+    "category": "good-news",
+    "source": "FNE Auvergne Rhône Alpes",
+    "image": "https://images.unsplash.com/photo-1772012230796-fed81b37c7d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NTk5ODJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Quelqu'un a compté. En France, la moitié des haies a disparu en cinquante ans — arrachées, rasées, sacrifiées à l'agrandissement des parcelles et aux engins qui tournent large. En Haute-Savoie, FNE lance aujourd'hui « Si on plant'Haie ?! », un programme concret pour inverser la tendance, haie après ",
+    "lieu": "Haute-Savoie",
+    "url": "/breves/2026-12-21-a/"
+  },
+  {
     "titre": "2,4 MÈTRES DE NEIGE EN ISÈRE : LA MONTAGNE QUI DÉMARRE EN TROMBE",
     "slug": "2026-12-20-a",
     "date": "2026-12-20T11:10:55.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Filets, épuisettes, seaux. Des agents de la fédération de pêche parcourent cet été les cours d'eau de Haute-Savoie les bottes dans vingt centimètres d'eau là où il en faudrait un mètre. La mission : sortir les poissons avant qu'ils ne meurent asphyxiés dans des flaques tièdes, et les transférer vers",
     "lieu": "Haute-Savoie",
     "url": "/breves/2026-10-21-a/"
-  },
-  {
-    "titre": "UNE FOSSE À LISIER CRÈVE ET LES USSES MEURENT SOUS LE LISIER",
-    "slug": "2026-10-20-a",
-    "date": "2026-10-20T10:25:28.000+02:00",
-    "datePrefix": "2026-10-20",
-    "category": "pollution",
-    "source": "Le Dauphiné",
-    "image": "https://images.unsplash.com/photo-1676753896835-aa75300ff7fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTI0OTE5Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Quelques mètres cubes de déjections liquides, une paroi qui lâche, et c'est une rivière entière qui suffoque. La rupture d'une fosse à lisier dans la vallée des Usses, en Haute-Savoie, a provoqué ce que les acteurs locaux n'hésitent pas à appeler \"une catastrophe majeure\" : une coulée de matières or",
-    "lieu": "Usses, Haute-Savoie",
-    "url": "/breves/2026-10-20-a/"
   }
 ]
