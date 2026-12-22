@@ -1,5 +1,17 @@
 [
   {
+    "titre": "UNE NAPPE D'HYDROCARBURES FILE VERS GENÈVE PAR L'ARVE",
+    "slug": "2026-12-22-a",
+    "date": "2026-12-22T12:58:50.000+02:00",
+    "datePrefix": "2026-12-22",
+    "category": "pollution",
+    "source": "Le Temps",
+    "image": "https://images.unsplash.com/photo-1655576939730-bff7f1402b84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NDQzMzB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "L'Arve comme autoroute chimique. Une pollution aux hydrocarbures localisée en Haute-Savoie est en train de dévaler la rivière vers le Rhône genevois — et ni les frontières administratives ni les frontières nationales ne ralentissent les molécules. Le scénario est classique dans sa mécanique, brutal ",
+    "lieu": "Vallée de l'Arve",
+    "url": "/breves/2026-12-22-a/"
+  },
+  {
     "titre": "HAIES CHAMPÊTRES EN HAUTE-SAVOIE : FNE VEUT REPLANTER CE QU'ON A RASÉ",
     "slug": "2026-12-21-a",
     "date": "2026-12-21T13:33:02.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Un chantier autoroutier, des associations qui tirent la sonnette d'alarme depuis des mois, et un silence des pouvoirs publics qui finit par coûter cher. La procureure d'Annecy vient de saisir la justice pour des \"manquements\" environnementaux liés au chantier de l'A412, cette liaison qui doit relier",
     "lieu": "Bonneville",
     "url": "/breves/2026-10-22-a/"
-  },
-  {
-    "titre": "DANS LES RIVIÈRES ASSÉCHÉES DU 74, ON PÊCHE LES POISSONS À LA MAIN POUR LES SAUVER",
-    "slug": "2026-10-21-a",
-    "date": "2026-10-21T10:36:00.000+02:00",
-    "datePrefix": "2026-10-21",
-    "category": "animaux",
-    "source": "ici.fr",
-    "image": "https://images.unsplash.com/photo-1740799514024-11f1f55ac9e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTI1Nzg5NjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Filets, épuisettes, seaux. Des agents de la fédération de pêche parcourent cet été les cours d'eau de Haute-Savoie les bottes dans vingt centimètres d'eau là où il en faudrait un mètre. La mission : sortir les poissons avant qu'ils ne meurent asphyxiés dans des flaques tièdes, et les transférer vers",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-10-21-a/"
   }
 ]
