@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-23-a",
+    "titre": "LA DRANSE REDESSINÉE : LA RIVIÈRE CHANGE DE GUEULE AVANT D'EMBRASSER LE LÉMAN",
+    "lieu": "Thonon-les-Bains",
+    "date": "2026-12-23T12:42:08.000+02:00",
+    "url": "/breves/2026-12-23-a/"
+  },
+  {
     "slug": "2026-12-22-a",
     "titre": "UNE NAPPE D'HYDROCARBURES FILE VERS GENÈVE PAR L'ARVE",
     "lieu": "Vallée de l'Arve",
@@ -1365,10 +1372,5 @@
     "slug": "2026-06-02-a",
     "lieu": "Arâches-la-Frasse",
     "url": "/breves/2026-06-02-a/"
-  },
-  {
-    "slug": "2026-06-01-a",
-    "lieu": "Lac Léman",
-    "url": "/breves/2026-06-01-a/"
   }
 ]
