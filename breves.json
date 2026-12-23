@@ -1,5 +1,17 @@
 [
   {
+    "titre": "LA DRANSE REDESSINÉE : LA RIVIÈRE CHANGE DE GUEULE AVANT D'EMBRASSER LE LÉMAN",
+    "slug": "2026-12-23-a",
+    "date": "2026-12-23T12:42:08.000+02:00",
+    "datePrefix": "2026-12-23",
+    "category": "eau",
+    "source": "Banque des Territoires",
+    "image": "https://images.unsplash.com/photo-1697704184019-a51998acbb4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMjk3Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Elle coule depuis les hauteurs du Chablais, dévale les gorges, traverse Thonon — et depuis peu, la Dranse n'arrive plus au Léman exactement comme avant. L'embouchure de la rivière a changé de profil, et ce n'est pas un caprice hydraulique : c'est le résultat d'un chantier de renaturation qui redessi",
+    "lieu": "Thonon-les-Bains",
+    "url": "/breves/2026-12-23-a/"
+  },
+  {
     "titre": "UNE NAPPE D'HYDROCARBURES FILE VERS GENÈVE PAR L'ARVE",
     "slug": "2026-12-22-a",
     "date": "2026-12-22T12:58:50.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Cent euros. C'est le tarif que risque désormais quiconque balance son sac-poubelle n'importe où dans cette ville de Haute-Savoie — et ça ne rigole pas. L'amende, appliquée par des agents assermentés qui patrouillent les rues et les bords de route, cible autant les dépôts sauvages discrets que les gr",
     "lieu": "Haute-Savoie",
     "url": "/breves/2026-10-23-a/"
-  },
-  {
-    "titre": "L'A412 TRAÎNÉE EN JUSTICE POUR SES ENTAILLES DANS LA TERRE",
-    "slug": "2026-10-22-a",
-    "date": "2026-10-22T10:39:11.000+02:00",
-    "datePrefix": "2026-10-22",
-    "category": "pollution",
-    "source": "La Radio Plus",
-    "image": "https://images.unsplash.com/photo-1589808541688-5e797b17d8ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTI2NjU1NTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Un chantier autoroutier, des associations qui tirent la sonnette d'alarme depuis des mois, et un silence des pouvoirs publics qui finit par coûter cher. La procureure d'Annecy vient de saisir la justice pour des \"manquements\" environnementaux liés au chantier de l'A412, cette liaison qui doit relier",
-    "lieu": "Bonneville",
-    "url": "/breves/2026-10-22-a/"
   }
 ]
