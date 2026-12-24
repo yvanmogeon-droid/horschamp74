@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-24-a",
+    "titre": "L'ABONDANCE AOP MONTE EN ALTITUDE POUR FUIR LA CHALEUR",
+    "lieu": "Vallée d'Abondance",
+    "date": "2026-12-24T12:48:33.000+02:00",
+    "url": "/breves/2026-12-24-a/"
+  },
+  {
     "slug": "2026-12-23-a",
     "titre": "LA DRANSE REDESSINÉE : LA RIVIÈRE CHANGE DE GUEULE AVANT D'EMBRASSER LE LÉMAN",
     "lieu": "Thonon-les-Bains",
@@ -1367,10 +1374,5 @@
     "slug": "2026-06-03-a",
     "lieu": "Lac Léman",
     "url": "/breves/2026-06-03-a/"
-  },
-  {
-    "slug": "2026-06-02-a",
-    "lieu": "Arâches-la-Frasse",
-    "url": "/breves/2026-06-02-a/"
   }
 ]
