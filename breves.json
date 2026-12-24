@@ -1,5 +1,17 @@
 [
   {
+    "titre": "L'ABONDANCE AOP MONTE EN ALTITUDE POUR FUIR LA CHALEUR",
+    "slug": "2026-12-24-a",
+    "date": "2026-12-24T12:48:33.000+02:00",
+    "datePrefix": "2026-12-24",
+    "category": "agriculture",
+    "source": "Ecomnews",
+    "image": "https://images.unsplash.com/photo-1693639953932-ff9d20a7fecd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMTY1MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Le fromage qui a donné son nom à une vache, à une vallée, à toute une identité haut-savoyarde — l'Abondance AOP — est en train de bouger ses curseurs. Pas métaphoriquement : les producteurs de la filière déplacent littéralement leurs pratiques vers les hauteurs, recalibrent les calendriers de pâtura",
+    "lieu": "Vallée d'Abondance",
+    "url": "/breves/2026-12-24-a/"
+  },
+  {
     "titre": "LA DRANSE REDESSINÉE : LA RIVIÈRE CHANGE DE GUEULE AVANT D'EMBRASSER LE LÉMAN",
     "slug": "2026-12-23-a",
     "date": "2026-12-23T12:42:08.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Six heures du matin, quai de Cornavin. Le Léman Express entre en gare et les voyageurs s'y engouffrent comme on remplit un tube de dentifrice. Sauf qu'ici, c'est 45 minutes de trajet debout, le visage dans le dos du voisin, un sac à dos dans les côtes. Les frontaliers haut-savoyards qui empruntent q",
     "lieu": "Haute-Savoie",
     "url": "/breves/2026-10-24-a/"
-  },
-  {
-    "titre": "UN SAC-POUBELLE ABANDONNÉ À 100 EUROS : LA VILLE QUI SORT LES CROCS",
-    "slug": "2026-10-23-a",
-    "date": "2026-10-23T10:31:25.000+02:00",
-    "datePrefix": "2026-10-23",
-    "category": "dechets",
-    "source": "Le Messager",
-    "image": "https://images.unsplash.com/photo-1697279037530-ca81149a080f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTI3NTE0ODV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Cent euros. C'est le tarif que risque désormais quiconque balance son sac-poubelle n'importe où dans cette ville de Haute-Savoie — et ça ne rigole pas. L'amende, appliquée par des agents assermentés qui patrouillent les rues et les bords de route, cible autant les dépôts sauvages discrets que les gr",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-10-23-a/"
   }
 ]
