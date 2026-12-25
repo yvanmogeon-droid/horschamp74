@@ -1,5 +1,17 @@
 [
   {
+    "titre": "80 MILLIONS POUR L'EAU DU 74 : LA FACTURE D'UN TERRITOIRE QUI DOUTE DE SA SOURCE",
+    "slug": "2026-12-25-a",
+    "date": "2026-12-25T12:38:34.000+02:00",
+    "datePrefix": "2026-12-25",
+    "category": "eau",
+    "source": "Le Dauphiné",
+    "image": "https://images.unsplash.com/photo-1548184937-ae6ebfcce670?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMDIzMTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Quarante-cinq ans. C'est l'horizon que fixent les acteurs de la gestion de l'eau en Haute-Savoie pour justifier 80 millions d'euros d'investissements : d'ici à 2070, le débit des cours d'eau pourrait chuter de 30 à 40 % dans certains bassins versants du département. Le plan Eau, porté par le Départe",
+    "lieu": "Haute-Savoie",
+    "url": "/breves/2026-12-25-a/"
+  },
+  {
     "titre": "L'ABONDANCE AOP MONTE EN ALTITUDE POUR FUIR LA CHALEUR",
     "slug": "2026-12-24-a",
     "date": "2026-12-24T12:48:33.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Octobre. L'heure où le lac d'Annecy devrait souffler, rechargé par les pluies d'automne et les premières neiges. Cette année, le scénario ne se déroule pas comme prévu : le niveau continue de baisser, et les spécialistes peinent à mettre une date sur le redressement. Ce n'est pas une anomalie passag",
     "lieu": "Annecy",
     "url": "/breves/2026-10-25-a/"
-  },
-  {
-    "titre": "LÉMAN COMPRESS : SARDINES EN PREMIÈRE CLASSE ENTRE GENÈVE ET ANNECY",
-    "slug": "2026-10-24-a",
-    "date": "2026-10-24T09:47:46.000+02:00",
-    "datePrefix": "2026-10-24",
-    "category": "mobilite",
-    "source": "Le Messager",
-    "image": "https://images.unsplash.com/photo-1649122662552-fb9f150c737b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTI4MzUyNjZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Six heures du matin, quai de Cornavin. Le Léman Express entre en gare et les voyageurs s'y engouffrent comme on remplit un tube de dentifrice. Sauf qu'ici, c'est 45 minutes de trajet debout, le visage dans le dos du voisin, un sac à dos dans les côtes. Les frontaliers haut-savoyards qui empruntent q",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-10-24-a/"
   }
 ]
