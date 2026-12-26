@@ -1,5 +1,17 @@
 [
   {
+    "titre": "LES REFUGES DES PAYS DE SAVOIE SONNENT L'ALARME AVANT QUE LE SAPIN SOIT DÉMONTÉ",
+    "slug": "2026-12-26-a",
+    "date": "2026-12-26T11:56:48.000+02:00",
+    "datePrefix": "2026-12-26",
+    "category": "animaux",
+    "source": "L'Essor Savoyard",
+    "image": "https://images.unsplash.com/photo-1777292296745-9a50a46a89d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyODYyMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Chaque année, le scénario se répète avec une régularité mécanique : un chiot sous le sapin le 25 décembre, et une cage vide au refuge dès janvier. En Pays de Savoie, les associations de protection animale n'ont pas attendu les lendemains de fête pour tirer la sonnette d'alarme — elles l'ont fait ava",
+    "lieu": "Pays de Savoie",
+    "url": "/breves/2026-12-26-a/"
+  },
+  {
     "titre": "80 MILLIONS POUR L'EAU DU 74 : LA FACTURE D'UN TERRITOIRE QUI DOUTE DE SA SOURCE",
     "slug": "2026-12-25-a",
     "date": "2026-12-25T12:38:34.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "Octobre était censé être le mois du rebond. Celui où les pluies de saison rechargent les nappes phréatiques après l'été, où la terre boit enfin. En Auvergne-Rhône-Alpes cette année, le scénario tourne court : les nappes restent au plancher, et personne ne peut dire avec certitude quand le robinet na",
     "lieu": "Auvergne-Rhône-Alpes",
     "url": "/breves/2026-10-26-a/"
-  },
-  {
-    "titre": "LAC D'ANNECY : EN OCTOBRE, LE NIVEAU CHUTE ET PERSONNE NE SAIT QUAND ÇA REPART",
-    "slug": "2026-10-25-a",
-    "date": "2026-10-25T10:09:08.000+02:00",
-    "datePrefix": "2026-10-25",
-    "category": "eau",
-    "source": "horticulture-abadie-pyrenees.com",
-    "image": "https://images.unsplash.com/photo-1599487507706-fc0bf6e8e9bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTI5MjI5NDh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Octobre. L'heure où le lac d'Annecy devrait souffler, rechargé par les pluies d'automne et les premières neiges. Cette année, le scénario ne se déroule pas comme prévu : le niveau continue de baisser, et les spécialistes peinent à mettre une date sur le redressement. Ce n'est pas une anomalie passag",
-    "lieu": "Annecy",
-    "url": "/breves/2026-10-25-a/"
   }
 ]
