@@ -1,5 +1,17 @@
 [
   {
+    "titre": "LE LÉMAN EXPRESS VEUT AVALER L'AIN : 1 300 VOYAGEURS OU UN RÊVE TROP GRAND ?",
+    "slug": "2026-12-27-a",
+    "date": "2026-12-27T12:07:30.000+02:00",
+    "datePrefix": "2026-12-27",
+    "category": "mobilite",
+    "source": "Le Progrès",
+    "image": "https://images.unsplash.com/photo-1782645569133-d30d2c34ca92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNzMyNTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "extrait": "Prolonger le Léman Express jusqu'à l'Ain — l'idée circule depuis un moment, mais elle vient de prendre une forme chiffrée qui divise. Selon Le Progrès, le potentiel de voyageurs sur cette extension est estimé à 1 300 personnes. Treize cents. Dans un département où les frontaliers se comptent en diza",
+    "lieu": "Ain",
+    "url": "/breves/2026-12-27-a/"
+  },
+  {
     "titre": "LES REFUGES DES PAYS DE SAVOIE SONNENT L'ALARME AVANT QUE LE SAPIN SOIT DÉMONTÉ",
     "slug": "2026-12-26-a",
     "date": "2026-12-26T11:56:48.000+02:00",
@@ -706,17 +718,5 @@
     "extrait": "C'est le genre de phrase qui fait froid dans le dos — et pourtant, c'est celle que lâchent les techniciens de l'usine de potabilisation de Chevilly, sur les rives du Léman. Chaque déchet abandonné dans un torrent de Morzine, chaque canette balancée dans un ruisseau de la Drôme savoyarde, voyage jusq",
     "lieu": "Chevilly",
     "url": "/breves/2026-10-27-a/"
-  },
-  {
-    "titre": "LA SÉCHERESSE VIDE LES NAPPES D'AUVERGNE-RHÔNE-ALPES : L'AUTOMNE NE SUFFIT PLUS",
-    "slug": "2026-10-26-a",
-    "date": "2026-10-26T11:32:40.000+02:00",
-    "datePrefix": "2026-10-26",
-    "category": "eau",
-    "source": "Lyon Demain",
-    "image": "https://images.unsplash.com/photo-1758456835467-77fe4a8d742e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjE3MDB8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTMwMTQzNjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "extrait": "Octobre était censé être le mois du rebond. Celui où les pluies de saison rechargent les nappes phréatiques après l'été, où la terre boit enfin. En Auvergne-Rhône-Alpes cette année, le scénario tourne court : les nappes restent au plancher, et personne ne peut dire avec certitude quand le robinet na",
-    "lieu": "Auvergne-Rhône-Alpes",
-    "url": "/breves/2026-10-26-a/"
   }
 ]
