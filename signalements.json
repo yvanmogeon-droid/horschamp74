@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-27-a",
+    "titre": "LE LÉMAN EXPRESS VEUT AVALER L'AIN : 1 300 VOYAGEURS OU UN RÊVE TROP GRAND ?",
+    "lieu": "Ain",
+    "date": "2026-12-27T12:07:30.000+02:00",
+    "url": "/breves/2026-12-27-a/"
+  },
+  {
     "slug": "2026-12-26-a",
     "titre": "LES REFUGES DES PAYS DE SAVOIE SONNENT L'ALARME AVANT QUE LE SAPIN SOIT DÉMONTÉ",
     "lieu": "Pays de Savoie",
@@ -1373,10 +1380,5 @@
     "slug": "2026-06-06-a",
     "lieu": "Lac Léman, Haute-Savoie",
     "url": "/breves/2026-06-06-a/"
-  },
-  {
-    "slug": "2026-06-05-a",
-    "lieu": "Haute-Savoie",
-    "url": "/breves/2026-06-05-a/"
   }
 ]
