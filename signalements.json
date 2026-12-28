@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-28-a",
+    "titre": "LA SÉCHERESSE VIDE LES NAPPES D'AUVERGNE-RHÔNE-ALPES : LA PLUIE NE SUFFIT PLUS",
+    "lieu": "Auvergne-Rhône-Alpes",
+    "date": "2026-12-28T14:52:02.000+02:00",
+    "url": "/breves/2026-12-28-a/"
+  },
+  {
     "slug": "2026-12-27-a",
     "titre": "LE LÉMAN EXPRESS VEUT AVALER L'AIN : 1 300 VOYAGEURS OU UN RÊVE TROP GRAND ?",
     "lieu": "Ain",
@@ -1375,10 +1382,5 @@
     "slug": "2026-06-07-a",
     "lieu": "Alpes",
     "url": "/breves/2026-06-07-a/"
-  },
-  {
-    "slug": "2026-06-06-a",
-    "lieu": "Lac Léman, Haute-Savoie",
-    "url": "/breves/2026-06-06-a/"
   }
 ]
