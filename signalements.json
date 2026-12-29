@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2026-12-29-a",
+    "titre": "TIGNES DÉCROCHE TROIS FLOCONS VERTS ET CHANGE LES RÈGLES DU JEU EN ALTITUDE",
+    "lieu": "Tignes",
+    "date": "2026-12-29T13:58:56.000+02:00",
+    "url": "/breves/2026-12-29-a/"
+  },
+  {
     "slug": "2026-12-28-a",
     "titre": "LA SÉCHERESSE VIDE LES NAPPES D'AUVERGNE-RHÔNE-ALPES : LA PLUIE NE SUFFIT PLUS",
     "lieu": "Auvergne-Rhône-Alpes",
@@ -1377,10 +1384,5 @@
     "lieu": "Grenoble",
     "date": "2026-06-07T10:57:51.000+02:00",
     "url": "/breves/2026-06-07-l-ia-pousse-comme-un-champignon-entre-lyon-et-gren/"
-  },
-  {
-    "slug": "2026-06-07-a",
-    "lieu": "Alpes",
-    "url": "/breves/2026-06-07-a/"
   }
 ]
