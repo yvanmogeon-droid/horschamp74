@@ -1,5 +1,12 @@
 [
   {
+    "slug": "2027-01-02-a",
+    "titre": "MALGRÉ LA TEMPÊTE ÉRIC, ILS PLONGENT DANS UN LAC À 5°C",
+    "lieu": "Lac du Bourget",
+    "date": "2027-01-02T12:39:06.000+02:00",
+    "url": "/breves/2027-01-02-a/"
+  },
+  {
     "slug": "2027-01-01-a",
     "titre": "UN GLACIER BAVAROIS ENTERRÉ : LES ALPES PERDENT UN DES LEURS",
     "lieu": "Alpes",
@@ -1381,10 +1388,5 @@
     "slug": "2026-06-10-a",
     "lieu": "Haute-Savoie",
     "url": "/breves/2026-06-10-a/"
-  },
-  {
-    "slug": "2026-06-09-a",
-    "lieu": "Annecy",
-    "url": "/breves/2026-06-09-a/"
   }
 ]
